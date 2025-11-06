@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Somit 👋
+I am passionate about data science and have started learning Python, machine learning, and data visualization. Recently i am a Digital Marketer and Web Designer.
 
-<!--
-**somit0/somit0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### 📚 Projects
+- [Titanic Survival Prediction](https://github.com/somit0/titanic-portfolio)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills
+Python | Pandas | Numpy | Matplotlib | Seaborn | Scikit-learn | Jupyter
+
+
+### 📫 Connect
+Email: [somitvishwakarma@yahoo.com]
